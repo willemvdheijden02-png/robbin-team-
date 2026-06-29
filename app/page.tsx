@@ -49,6 +49,20 @@ export default function Home() {
         >
           Klantportaal →
         </Link>
+        <Link
+          href="/canvas"
+          style={{
+            padding: "0.75rem 1.5rem",
+            background: "transparent",
+            color: "#a855f7",
+            border: "1px solid #a855f7",
+            borderRadius: "0.5rem",
+            textDecoration: "none",
+            fontWeight: 600,
+          }}
+        >
+          Canvas →
+        </Link>
       </div>
     </main>
   );
